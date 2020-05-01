@@ -5,7 +5,7 @@ If you have any suggestions, bug-reports or further questions, please create an 
 
 ## Pages:
 * [Home](Home)
-* [Configs](Configs)
+* [Config](Config)
 * [Installation](Installation)
 * [FAQ](FAQ)
 * [PlaceHolders](PlaceHolders)
